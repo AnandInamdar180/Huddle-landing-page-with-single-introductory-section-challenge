@@ -1,0 +1,48 @@
+body {
+  background-color: hsl(257, 40%, 49%);
+  background-image: url(images/bg-desktop.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.parent {
+  display: flex;
+  justify-content: center;
+  align-items: left;
+  height: 1100px;
+  font-size: 30px;
+  padding-top: 170px;
+  padding-left: 70px;
+  border-radius: 30px;
+}
+.logo {
+  height: 70px;
+  width: auto;
+  display: flex;
+  padding-top: 70px;
+  padding-left: 150px;
+}
+.child-image-section img {
+  padding-top: -150px;
+  display: flex;
+  height: 800px;
+  width: auto;
+}
+.child-content-section {
+  font-family: "Poppins", sans-serif;
+  border-radius: 20px;
+  padding-left: 30px;
+  color: aliceblue;
+}
+.button button {
+  display: flex;
+  justify-content: left;
+  border-radius: 60px;
+  font-size: 20px;
+ size: 50px;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  padding: 20px 40px;     /* Increase values for a bigger button */
+  font-size: 1.25rem;
+  color: hsl(300, 69%, 71%);
+  
+}
